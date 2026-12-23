@@ -1,0 +1,13 @@
+row  0: offset > 0: min (mu-1)/tan(tilt) = 5.3441e-03 at x0-12 = 0.166693, tilt 1.52e-05, offset 1.82e-12
+row  1: offset > 0: min (mu-1)/tan(tilt) = 3.6497e-03 at x0-12 = 0.166649, tilt 1.52e-05, offset 2.02e-12 | offset < 0: 3.3949e-03 at 0.166649, 1.35e-05, -1.86e-12
+row  2: offset > 0: min (mu-1)/tan(tilt) = 3.4640e-03 at x0-12 = 0.166692, tilt 1.43e-05, offset 1.77e-12 | offset < 0: 3.3037e-03 at 0.166678, 1.36e-05, -1.64e-12
+row  3: offset > 0: min (mu-1)/tan(tilt) = 3.1866e-03 at x0-12 = 0.166648, tilt 1.51e-05, offset 2.12e-12 | offset < 0: 2.9973e-03 at 0.166649, 1.51e-05, -2.19e-12
+row  4: offset > 0: min (mu-1)/tan(tilt) = 3.7403e-03 at x0-12 = 0.416684, tilt 1.50e-05, offset 2.11e-12 | offset < 0: 3.5265e-03 at 0.416675, 1.45e-05, -2.53e-12
+row  5: offset > 0: min (mu-1)/tan(tilt) = 1.1436e-02 at x0-12 = -0.000008, tilt 8.74e-06, offset 1.48e-12 | offset < 0: 1.0095e-02 at -0.000014, 1.52e-05, -9.17e-11
+row  6: offset > 0: min (mu-1)/tan(tilt) = 1.6851e-02 at x0-12 = -0.000013, tilt 1.41e-05, offset 4.94e-12 | offset < 0: 1.5210e-02 at -0.000014, 1.40e-05, -8.77e-11
+row  7: offset > 0: min (mu-1)/tan(tilt) = 2.2706e-02 at x0-12 = -0.000014, tilt 1.44e-05, offset 3.17e-12 | offset < 0: 2.2104e-02 at -0.000014, 1.46e-05, -1.05e-10
+row  8: offset > 0: min (mu-1)/tan(tilt) = 2.6759e-02 at x0-12 = -0.000015, tilt 1.50e-05, offset 4.49e-12 | offset < 0: 2.5683e-02 at -0.000001, 1.03e-06, -5.10e-13
+row  9: offset > 0: min (mu-1)/tan(tilt) = 2.9747e-02 at x0-12 = -0.000013, tilt 1.35e-05, offset 3.42e-12 | offset < 0: 2.8274e-02 at -0.000014, 1.53e-05, -1.26e-10
+row 10: offset > 0: min (mu-1)/tan(tilt) = 3.0311e-02 at x0-12 = -0.000012, tilt 1.25e-05, offset 1.57e-12 | offset < 0: 2.8342e-02 at -0.000014, 1.42e-05, -8.12e-11
+row 11: offset > 0: min (mu-1)/tan(tilt) = 3.4356e-02 at x0-12 = 0.000000, tilt 5.18e-09, offset 7.68e-16 | offset < 0: 3.4470e-02 at 0.000014, 1.38e-05, -1.72e-12
+100000 squares per row: mu(Q) < 1 found 0 times; smallest (mu-1)/tan(tilt) = 2.9973e-03

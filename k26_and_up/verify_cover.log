@@ -1,0 +1,18 @@
+[1] nm=12 q=12 scale=4294967296  max density 6.2146 : non-negative, symmetric  OK
+[2] total mass = K^2 - G for all K>=26 (exact), G = 4950281786640 / 618475290624 = 8.004008990635  OK
+[3] rows exact; kappa*=2.045e-03 beta=4.526e-02 sigma=1.910e-03 (Bm=5.71 Tm=1.18 Sm=0.05); lemma region: tilt,offset <= 1.526e-05  OK
+    start column  0 done: boxes 1.564e+08, smallest mu(Q)-1 at box centres 8.697e-08, 56 s
+    start column  1 done: boxes 1.291e+08, smallest mu(Q)-1 at box centres 1.237e-07, 113 s
+    start column  2 done: boxes 1.392e+08, smallest mu(Q)-1 at box centres 1.016e-07, 177 s
+    start column  3 done: boxes 1.383e+08, smallest mu(Q)-1 at box centres 1.168e-07, 241 s
+    start column  4 done: boxes 1.065e+08, smallest mu(Q)-1 at box centres 2.362e-07, 292 s
+    start column  5 done: boxes 7.957e+07, smallest mu(Q)-1 at box centres 3.373e-07, 333 s
+    start column  6 done: boxes 6.809e+07, smallest mu(Q)-1 at box centres 4.447e-07, 370 s
+    start column  7 done: boxes 6.586e+07, smallest mu(Q)-1 at box centres 5.369e-07, 407 s
+    start column  8 done: boxes 6.610e+07, smallest mu(Q)-1 at box centres 6.009e-07, 445 s
+    start column  9 done: boxes 6.491e+07, smallest mu(Q)-1 at box centres 6.268e-07, 481 s
+    start column 10 done: boxes 6.312e+07, smallest mu(Q)-1 at box centres 6.255e-07, 515 s
+    start column 11 done: boxes 6.027e+07, smallest mu(Q)-1 at box centres 3.767e-07, 549 s
+    start column 12 done: boxes 5.847e+08, smallest mu(Q)-1 at box centres 8.697e-08, 774 s
+[4] mu(Q)>=1 for every closed unit square: OK  (boxes 1.7221e+09, 774 s)
+VERIFIED: s(K^2-8) = K for every integer K >= 26

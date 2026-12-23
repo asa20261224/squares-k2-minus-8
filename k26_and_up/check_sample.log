@@ -1,0 +1,6 @@
+K=26: total mass 667.995991009 = K^2 - 8.004008991
+  1000000 squares over the whole container, all directions: smallest mu(Q)-1 = 1.621e-14 at centre (13.224437, 13.129885), tilt 0.864315; below -1e-9: 0
+K=27: total mass 720.995991009 = K^2 - 8.004008991
+  1000000 squares over the whole container, all directions: smallest mu(Q)-1 = -2.915e-13 at centre (14.386614, 14.435887), tilt -0.003428; below -1e-9: 0
+K=40: total mass 1591.995991010 = K^2 - 8.004008990
+  1000000 squares over the whole container, all directions: smallest mu(Q)-1 = -2.743e-12 at centre (23.646792, 22.861762), tilt 0.151720; below -1e-9: 0
