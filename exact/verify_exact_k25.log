@@ -1,0 +1,16 @@
+K^2 - total mass = 4948978405404 / 618475290624 = 8.001901580273018..., so c = 8
+start column  0 done: bounds 29358663, accepted boxes 12482166, special 6733, open 0, 20 s
+start column  1 done: bounds 70225209, accepted boxes 30493618, special 14321, open 0, 52 s
+start column  2 done: bounds 113970160, accepted boxes 49551251, special 21826, open 0, 91 s
+start column  3 done: bounds 159533705, accepted boxes 69672675, special 31023, open 0, 129 s
+start column  4 done: bounds 205501426, accepted boxes 89991929, special 40696, open 0, 161 s
+start column  5 done: bounds 252531464, accepted boxes 110832756, special 51576, open 0, 194 s
+start column  6 done: bounds 302684911, accepted boxes 133189642, special 63501, open 0, 229 s
+start column  7 done: bounds 356125234, accepted boxes 157109095, special 76014, open 0, 268 s
+start column  8 done: bounds 413506125, accepted boxes 182883307, special 88205, open 0, 308 s
+start column  9 done: bounds 473891170, accepted boxes 210092052, special 101066, open 0, 350 s
+start column 10 done: bounds 532335208, accepted boxes 236446506, special 112154, open 0, 390 s
+start column 11 done: bounds 580570308, accepted boxes 257991477, special 190150, open 0, 424 s
+start column 12 done: bounds 580608902, accepted boxes 257992649, special 244868, open 0, 424 s
+smallest accepted bound: 25774 ticks of 1/(144*2^44)
+PROVED: s(25^2-8) = s(617) = 25

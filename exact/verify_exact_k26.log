@@ -1,0 +1,17 @@
+K^2 - total mass = 4950281786640 / 618475290624 = 8.004008990634853..., so c = 8
+strip rows exact, (C1)-(C4) hold; edge lemma used for tilt and offset up to 2^-16
+start column  0 done: bounds 113302410, accepted boxes 29960746, special 2352, open 0, 65 s
+start column  1 done: bounds 219896356, accepted boxes 63775987, special 4440, open 0, 127 s
+start column  2 done: bounds 344337968, accepted boxes 100947224, special 39558, open 0, 195 s
+start column  3 done: bounds 468050587, accepted boxes 137840486, special 75041, open 0, 262 s
+start column  4 done: bounds 568268625, accepted boxes 169233235, special 93991, open 0, 321 s
+start column  5 done: bounds 651164934, accepted boxes 197436841, special 112770, open 0, 369 s
+start column  6 done: bounds 723542102, accepted boxes 224375879, special 139884, open 0, 408 s
+start column  7 done: bounds 795334298, accepted boxes 252029553, special 170870, open 0, 446 s
+start column  8 done: bounds 867114938, accepted boxes 280758803, special 197478, open 0, 485 s
+start column  9 done: bounds 937380934, accepted boxes 309501633, special 210792, open 0, 527 s
+start column 10 done: bounds 1005546115, accepted boxes 338211287, special 220177, open 0, 566 s
+start column 11 done: bounds 1074456043, accepted boxes 365570092, special 221659, open 0, 605 s
+start column 12 done: bounds 1583325986, accepted boxes 476353511, special 272212, open 0, 861 s
+smallest accepted bound: 2 ticks of 1/(144*2^44)
+PROVED: s(K^2-8) = K for every integer K >= 26

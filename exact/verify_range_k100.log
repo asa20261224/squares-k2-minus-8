@@ -1,0 +1,18 @@
+K^2 - total mass = 4950281786640 / 618475290624 = 8.004008990634853..., so c = 8
+strip rows exact, (C1)-(C4) hold; edge lemma used for tilt and offset up to 2^-16
+density + 4076/2^32 outside the centre; K^2 - total mass > 8 for 26 <= K <= 100; the edge lemma is not used
+start column  0 done: bounds 138440570, accepted boxes 29156155, special 0, open 0, 44 s
+start column  1 done: bounds 273768778, accepted boxes 62681570, special 0, open 0, 93 s
+start column  2 done: bounds 393272584, accepted boxes 93856982, special 0, open 0, 137 s
+start column  3 done: bounds 502857340, accepted boxes 124923920, special 0, open 0, 178 s
+start column  4 done: bounds 601756660, accepted boxes 154354388, special 0, open 0, 216 s
+start column  5 done: bounds 689957344, accepted boxes 182382992, special 0, open 0, 251 s
+start column  6 done: bounds 771462892, accepted boxes 210004991, special 0, open 0, 283 s
+start column  7 done: bounds 850617258, accepted boxes 238294530, special 0, open 0, 314 s
+start column  8 done: bounds 927993170, accepted boxes 267528613, special 0, open 0, 345 s
+start column  9 done: bounds 1001083238, accepted boxes 296481673, special 0, open 0, 375 s
+start column 10 done: bounds 1069590868, accepted boxes 325175669, special 0, open 0, 403 s
+start column 11 done: bounds 1132553189, accepted boxes 351577768, special 351, open 0, 429 s
+start column 12 done: bounds 1677540483, accepted boxes 445281228, special 675, open 0, 606 s
+smallest accepted bound: 13 ticks of 1/(144*2^44)
+PROVED: s(K^2-8) = K for every integer K with 26 <= K <= 100
