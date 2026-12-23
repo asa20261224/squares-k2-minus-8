@@ -1,0 +1,23 @@
+name = "squares_k2_minus_8"
+defaultTargets = ["SqCover"]
+# without this line every import of a Mathlib file gives a warning, and these warnings multiply along the import graph
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+# the checker and the certificates for k = 24 and 25, compiled to native code
+[[lean_lib]]
+name = "SqCheck"
+precompileModules = true
+
+# the same for the pattern of k >= 26
+[[lean_lib]]
+name = "SqWall"
+precompileModules = true
+
+# the proofs
+[[lean_lib]]
+name = "SqCover"
