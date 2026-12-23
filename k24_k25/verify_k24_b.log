@@ -1,0 +1,14 @@
+K=24 q=12: K^2 - mass = 4950900578776 / 618475290624 = 8.005009502936, c = 8
+start column 0 done: boxes 2.694e+07, open 0, 117 s
+start column 1 done: boxes 6.458e+07, open 0, 246 s
+start column 2 done: boxes 1.050e+08, open 0, 380 s
+start column 3 done: boxes 1.476e+08, open 0, 509 s
+start column 4 done: boxes 1.902e+08, open 0, 628 s
+start column 5 done: boxes 2.340e+08, open 0, 759 s
+start column 6 done: boxes 2.803e+08, open 0, 925 s
+start column 7 done: boxes 3.299e+08, open 0, 1054 s
+start column 8 done: boxes 3.828e+08, open 0, 1178 s
+start column 9 done: boxes 4.379e+08, open 0, 1305 s
+start column 10 done: boxes 4.936e+08, open 0, 1438 s
+start column 11 done: boxes 5.145e+08, open 0, 1485 s
+ACCEPTED: s(24^2-8) = s(568) = 24  (boxes 5.145e+08, smallest accepted bound 2.4e-11, 1485 s)

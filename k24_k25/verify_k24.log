@@ -1,0 +1,17 @@
+[1] K=24 q=12 scale=4294967296: non-negative, symmetric  OK
+[2] total mass = K^2 - G (exact), G = 4950900578776 / 618475290624 = 8.005009502936, c = 8  OK
+[3] 300000 random squares (whole container, all directions): smallest mu(Q)-1 = 4.379e-04, fast vs direct evaluation differ by at most 1.1e-12  OK
+    start column  0 done: boxes so far 2.694e+07, smallest mu(Q)-1 at box centres 2.419e-05, 58 s
+    start column  1 done: boxes so far 6.458e+07, smallest mu(Q)-1 at box centres 2.419e-05, 147 s
+    start column  2 done: boxes so far 1.050e+08, smallest mu(Q)-1 at box centres 2.419e-05, 241 s
+    start column  3 done: boxes so far 1.476e+08, smallest mu(Q)-1 at box centres 2.419e-05, 351 s
+    start column  4 done: boxes so far 1.902e+08, smallest mu(Q)-1 at box centres 2.419e-05, 461 s
+    start column  5 done: boxes so far 2.340e+08, smallest mu(Q)-1 at box centres 2.419e-05, 570 s
+    start column  6 done: boxes so far 2.803e+08, smallest mu(Q)-1 at box centres 2.419e-05, 716 s
+    start column  7 done: boxes so far 3.299e+08, smallest mu(Q)-1 at box centres 2.419e-05, 848 s
+    start column  8 done: boxes so far 3.828e+08, smallest mu(Q)-1 at box centres 2.419e-05, 981 s
+    start column  9 done: boxes so far 4.379e+08, smallest mu(Q)-1 at box centres 2.419e-05, 1150 s
+    start column 10 done: boxes so far 4.936e+08, smallest mu(Q)-1 at box centres 2.419e-05, 1353 s
+    start column 11 done: boxes so far 5.145e+08, smallest mu(Q)-1 at box centres 2.419e-05, 1433 s
+[4] mu(Q)>=1 for every closed unit square: OK  (boxes 5.1445e+08, 1433 s)
+VERIFIED: s(24^2-8) = s(568) = 24

@@ -1,0 +1,15 @@
+K=25 q=12: K^2 - mass = 4948978405404 / 618475290624 = 8.001901580273, c = 8
+start column 0 done: boxes 2.915e+07, open 0, 64 s
+start column 1 done: boxes 6.944e+07, open 0, 171 s
+start column 2 done: boxes 1.126e+08, open 0, 310 s
+start column 3 done: boxes 1.574e+08, open 0, 440 s
+start column 4 done: boxes 2.026e+08, open 0, 630 s
+start column 5 done: boxes 2.487e+08, open 0, 806 s
+start column 6 done: boxes 2.979e+08, open 0, 937 s
+start column 7 done: boxes 3.504e+08, open 0, 1078 s
+start column 8 done: boxes 4.066e+08, open 0, 1223 s
+start column 9 done: boxes 4.659e+08, open 0, 1423 s
+start column 10 done: boxes 5.231e+08, open 0, 1652 s
+start column 11 done: boxes 5.704e+08, open 0, 1846 s
+start column 12 done: boxes 5.704e+08, open 0, 1846 s
+ACCEPTED: s(25^2-8) = s(617) = 25  (boxes 5.704e+08, smallest accepted bound 1.6e-11, 1846 s)
